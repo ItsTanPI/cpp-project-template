@@ -37,6 +37,7 @@ CMakeUserPresets.json
 .idea/
 .cache/
 .clangd
+.clang-format
 
 # =============================================
 # Compiled Binaries and Object Files
