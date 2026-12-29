@@ -1,0 +1,52 @@
+CompileFlags:
+    CompilationDatabase: build/dev
+    Add: [-std=c++17]
+
+Diagnostics:
+    ClangTidy:
+        Add: [performance-*, modernize-*, bugprone-*, readability-*]
+        Remove: [modernize-use-trailing-return-type, readability-magic-numbers]
+        CheckOptions:
+            readability-identifier-naming.VariableCase: camelCase
+
+    UnusedIncludes: Strict
+
+    MissingIncludes: Strict
+
+    Suppress: ["unused-parameter", "missing-field-initializers"]
+
+Completion:
+    AllScopes: No
+    ArgumentLists: Delimiters
+    HeaderInsertion: IWYU
+    CodePatterns: All
+
+# Completion:
+#     AllScopes: Yes
+#     ArgumentLists: FullPlaceholders
+#     HeaderInsertion: IWYU
+#     CodePatterns: All
+
+# InlayHints:
+#     Enabled: Yes
+#     ParameterNames: Yes
+#     DeducedTypes: Yes
+#     Designators: Yes
+#     BlockEnd: No
+#     DefaultArguments: Yes
+#     TypeNameLimit: 24
+
+Hover:
+    ShowAKA: Yes
+
+Index:
+    Background: Build
+    StandardLibrary: Yes
+
+Style:
+    FullyQualifiedNamespaces: []
+    QuotedHeaders: ["src/.*"]
+    AngledHeaders: ["third_party/.*"]
+
+Documentation:
+    CommentFormat: Doxygen

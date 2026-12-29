@@ -1,0 +1,44 @@
+[
+    {
+        "label": "Project: Run (Dev)",
+        "command": "cmd.exe",
+        "args": ["/c", "start", "\"\"", ".zed\\scripts\\build\\run_dev.bat"],
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "reveal": "never",
+        "hide": "always",
+    },
+    {
+        "label": "Project: Build Dev",
+        "command": "cmd.exe",
+        "args": ["/c", "start", "\"\"", ".zed\\scripts\\build\\build_dev.bat"],
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "reveal": "never",
+        "hide": "always",
+    },
+    {
+        "label": "Project: Build Release",
+        "command": "cmd.exe",
+        "args": [
+            "/c",
+            "start",
+            "\"\"",
+            ".zed\\scripts\\build\\build_release.bat",
+        ],
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "reveal": "never",
+        "hide": "always",
+    },
+    {
+        "label": "Project: Clean Release Build",
+        "command": "cmd.exe",
+        "args": [
+            "/c",
+            "start",
+            "\"\"",
+            ".zed\\scripts\\build\\build_release_clean.bat",
+        ],
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "reveal": "never",
+        "hide": "always",
+    },
+]

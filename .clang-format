@@ -1,0 +1,13 @@
+BasedOnStyle: LLVM
+BreakBeforeBraces: Allman
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+PointerAlignment: Left
+ReferenceAlignment: Pointer
+
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 4
+ReflowComments: true
+CommentPragmas: "^ IWYU pragma:"

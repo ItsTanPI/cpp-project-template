@@ -1,0 +1,26 @@
+{
+    "indent_guides": {
+        "coloring": "indent_aware",
+    },
+    "tab_size": 4,
+    "hard_tabs": false,
+    "enable_language_server": false,
+    "languages": {
+        "C": {
+            "tab_size": 4,
+            "hard_tabs": false,
+            "enable_language_server": true,
+            "language_servers": ["clangd"],
+            "formatter": "language_server",
+            "format_on_save": "on",
+        },
+        "C++": {
+            "tab_size": 4,
+            "hard_tabs": false,
+            "enable_language_server": true,
+            "language_servers": ["clangd"],
+            "formatter": "language_server",
+            "format_on_save": "on",
+        },
+    },
+}

@@ -1,0 +1,19 @@
+// Project-local debug tasks
+//
+// For more documentation on how to configure debug tasks,
+// see: https://zed.dev/docs/debugger
+//
+[
+	{
+		"label": "Project: Debug (Dev)",
+		"adapter": "CodeLLDB",
+		"request": "launch",
+		"program": "$ZED_WORKTREE_ROOT/build/dev/.exe",
+		"cwd": "$ZED_WORKTREE_ROOT",
+		"stopOnEntry": false,
+		"build": {
+			"command": ".zed/scripts/build/build_dev.bat",
+			"args": [],
+		},
+	},
+]

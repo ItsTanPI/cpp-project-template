@@ -1,0 +1,19 @@
+{
+	"version": 6,
+	"configurePresets": [
+		{
+			"name": "dev-local",
+			"inherits": "dev",
+			"cacheVariables": {
+				"CMAKE_CXX_COMPILER": "clang++"
+			}
+		},
+		{
+			"name": "release-local",
+			"inherits": "release",
+			"cacheVariables": {
+				"CMAKE_CXX_COMPILER": "clang++"
+			}
+		}
+	]
+}
